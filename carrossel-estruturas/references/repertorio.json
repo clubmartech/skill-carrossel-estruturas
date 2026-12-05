@@ -1,0 +1,867 @@
+{
+ "nota": "Catálogo de estruturas de carrossel. Os exemplos são fictícios e de nichos variados; a lição de cada estrutura é o que se reaproveita. Troque nicho, marca e dados pelos seus. Layouts (function) são nomes de composição, não de identidade visual.",
+ "models": [
+  {
+   "id": "M01",
+   "name": "Manifesto de conexão",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "O resultado atravessa mais de uma área; o trabalho continua depois da ferramenta e termina numa crença.",
+   "exemplo_nicho": "Clínica odontológica",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Agendar não é atender. · O cuidado continua na recepção, na sala e no pós-consulta."
+    },
+    {
+     "function": "constellation dark",
+     "headline": "01 / olhe a relação · O resultado atravessa mais de uma área. · Uma decisão da recepção muda o trabalho de quem atende depois. Recepção ↓ contexto ↓ dentista"
+    },
+    {
+     "function": "essay light",
+     "headline": "02 / no cotidiano · A ficha entra. O cuidado começa. · Registrar a queixa é uma parte; fazê-la chegar a quem atende é o trabalho inteiro."
+    },
+    {
+     "function": "spread dark",
+     "headline": "03 / do pedido ao atendimento · O sistema entra em um caminho. · 01 Antes da escolha: que problema do paciente merece ser resolvido? 02 Na passagem: que contexto acompanha? 03 Depois: quem confirma que funcionou?"
+    },
+    {
+     "function": "manifesto light",
+     "headline": "Para levar ao trabalho · Quem executa também escolhe o caminho. · Entender as relações. Explicar as escolhas. Aplicar com critério."
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "name": "Raio-X da operação",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Localizar onde o trabalho espera antes de acelerar; mostrar uma exceção com caminho de retorno.",
+   "exemplo_nicho": "Loja virtual de móveis",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "O pedido está parado. Onde o trabalho espera? · Automatizar também exige uma passagem que alguém entende."
+    },
+    {
+     "function": "timeline light",
+     "headline": "01 / acompanhe um caso · O painel não mostra toda a rotina. · Chega: o pedido entra com endereço e prazo? Espera: que decisão falta? Segue: quem libera?"
+    },
+    {
+     "function": "photoform dark",
+     "headline": "02 / localize a passagem · Antes de acelerar, observe a espera. · 01 Entrada: o que estava disponível? 02 Dependência: o que ou quem faltou? 03 Retorno: de onde o caso continua?"
+    },
+    {
+     "function": "exception light",
+     "headline": "03 / exemplo · O pedido veio sem o código postal de entrega. · Receber ↓ Identificar a lacuna ↓ Nomear quem complementa ↓ Retomar a etapa combinada"
+    },
+    {
+     "function": "checklist dark",
+     "headline": "Para levar ao trabalho · Qual passagem ainda depende de improviso? · 01 Escolha uma rotina. 02 Converse com quem recebe. 03 Combine o que passa junto."
+    }
+   ]
+  },
+  {
+   "id": "M03",
+   "name": "Caso de cadastro e conversa",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Um registro útil preserva a conversa; comparar o mesmo pedido com e sem contexto e fechar com um acordo de passagem.",
+   "exemplo_nicho": "Consultoria financeira B2B",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "O contato chegou. A conversa veio junto? · Um cadastro deve ajudar a próxima pessoa a continuar o atendimento."
+    },
+    {
+     "function": "record dark",
+     "headline": "01 / exemplo · O contato existe. A dúvida continua aberta. · Identificação: disponível. Interesse: previdência para sócios. Próxima ação: “entrar em contato”."
+    },
+    {
+     "function": "compare light",
+     "headline": "02 / o mesmo pedido · Contexto muda a próxima conversa. · Sem contexto: “Quer conhecer o serviço.” Com contexto: “Quer comparar previdência para sócios; já leu o guia de custos.”"
+    },
+    {
+     "function": "handoff dark",
+     "headline": "03 / acordo de passagem · Quem recebe precisa saber de onde continuar. · 01 O que a pessoa já contou. 02 O que falta saber. 03 Quem retoma e quando."
+    },
+    {
+     "function": "receipt light",
+     "headline": "Para levar ao trabalho · Seu cadastro guarda dados. E preserva a conversa? · Pedido: o que precisa ser resolvido? Contexto: o que não pode se perder? Continuidade: quem retoma?"
+    }
+   ]
+  },
+  {
+   "id": "M04",
+   "name": "Do dado à decisão",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Definir evento, base e período antes de comparar números; mostrar uma leitura incompleta e outra verificável.",
+   "exemplo_nicho": "Delivery de comida",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Seu indicador responde a qual pergunta? · O nome da métrica não explica sozinho o que foi medido."
+    },
+    {
+     "function": "definition light",
+     "headline": "01 / antes da comparação · A mesma palavra pode esconder outra contagem. · Pedidos ≠ clientes novos. São eventos diferentes: um cliente antigo pede de novo."
+    },
+    {
+     "function": "metric dark",
+     "headline": "02 / ficha de métrica · Combine o significado antes do gráfico. · Evento: o que conta como ocorrência? Base: quais registros entram? Período: de quando a quando? Decisão: o que muda se subir ou cair?"
+    },
+    {
+     "function": "comparison light",
+     "headline": "03 / exemplo · A contagem pode mudar sem o negócio melhorar. · Leitura incompleta: “Os pedidos subiram 20%.” Leitura verificável: “Subiram porque a base incluiu a semana de promoção.”"
+    },
+    {
+     "function": "questions dark",
+     "headline": "Para levar ao trabalho · Que decisão esse número ajuda a tomar? · 01 Defina o evento. 02 Compare a mesma base e janela. 03 Registre a decisão."
+    }
+   ]
+  },
+  {
+   "id": "M05",
+   "name": "Mapa de integração",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Conectar sistemas é combinar o que passa junto: contrato de informação, caminho de exceção e acordo final.",
+   "exemplo_nicho": "Agência de viagens",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Integração também é um acordo. · Os dados chegam ao outro sistema. O contexto precisa acompanhar."
+    },
+    {
+     "function": "map dark",
+     "headline": "01 / desenhe a função · Conecte o trabalho, além dos sistemas. · Capturar a reserva → preservar as preferências do viajante → orientar quem emite o bilhete."
+    },
+    {
+     "function": "contract light",
+     "headline": "02 / contrato de informação · O que precisa passar com a reserva? · Na origem: reserva, preferências e identificador. No destino: quem emite, até quando e o que fazer se faltar dado."
+    },
+    {
+     "function": "fork dark",
+     "headline": "03 / caminho de exceção · Se faltar informação, o fluxo faz o quê? · O contexto permite continuar? Sim: seguir com responsável definido. Não: devolver a quem complementa."
+    },
+    {
+     "function": "agreement light",
+     "headline": "Para levar ao trabalho · Antes de conectar, combine a passagem. · 01 Entrada: qual informação é necessária? 02 Exceção: quem revisa quando falta? 03 Retorno: como o caso volta?"
+    }
+   ]
+  },
+  {
+   "id": "M06",
+   "name": "Laboratório de experimento",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Formular hipótese, comparar duas versões com uma pergunta definida e registrar o aprendizado para a decisão.",
+   "exemplo_nicho": "Aplicativo de idiomas",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Antes de mudar tudo, escolha o que aprender. · Um teste precisa de uma pergunta que ajude a decidir o próximo passo."
+    },
+    {
+     "function": "hypothesis light",
+     "headline": "01 / formule a hipótese · Qual mudança pode alterar o comportamento? · Se mudarmos o horário do lembrete… esperamos observar mais lições concluídas na semana."
+    },
+    {
+     "function": "lab dark",
+     "headline": "02 / exemplo · Duas versões. Uma pergunta definida. · Versão A: lembrete às 8h. Versão B: lembrete às 20h. Pergunta: qual horário aumenta as lições concluídas?"
+    },
+    {
+     "function": "logbook light",
+     "headline": "03 / registre o percurso · O aprendizado precisa voltar à decisão. · 01 Antes: hipótese, condição e critério de leitura. 02 Durante: o que foi observado. 03 Depois: o que decidimos."
+    },
+    {
+     "function": "decision dark",
+     "headline": "Para levar ao trabalho · O que esse teste permite decidir agora? · Continuar: há direção que merece nova observação. Ajustar: a pergunta precisa mudar. Parar: nada mudou o suficiente."
+    }
+   ]
+  },
+  {
+   "id": "M07",
+   "name": "Mito e critério",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Questionar uma crença sem ridicularizar quem a adota; oferecer um critério de revisão em frentes e um exemplo de pedido melhor.",
+   "exemplo_nicho": "Escritório de contabilidade",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "A IA entregou o resumo. Quem confere? · Uma resposta bem escrita ainda precisa funcionar no seu contexto."
+    },
+    {
+     "function": "myth dark",
+     "headline": "01 / a crença · “Parece convincente” é critério suficiente? · Fluência não comprova exatidão. A forma da resposta não mostra se a informação se sustenta."
+    },
+    {
+     "function": "review light",
+     "headline": "02 / revisão em três frentes · Confira antes de incorporar ao trabalho. · 01 Contexto: considera o pedido e as restrições? 02 Evidência: de onde vêm os valores? 03 Aplicação: serve à próxima ação?"
+    },
+    {
+     "function": "brief dark",
+     "headline": "03 / exemplo · O pedido pode deixar a revisão mais clara. · Pedido genérico: “Resuma o balanço.” Pedido com critério: objetivo, período, o que separar de hipótese."
+    },
+    {
+     "function": "gate light",
+     "headline": "Para levar ao trabalho · Qual parte da entrega você precisa verificar? · 01 O que foi afirmado? Separe dado, hipótese e interpretação. 02 O que ficou de fora? 03 Quem assina?"
+    }
+   ]
+  },
+  {
+   "id": "M08",
+   "name": "Checklist de acesso",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Tratar permissão como ciclo (entrada, mudança, saída); registro com justificativa atual; decisão de manter ou ajustar.",
+   "exemplo_nicho": "Imobiliária",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Quem ainda precisa desse acesso? · A responsabilidade mudou. A permissão acompanhou?"
+    },
+    {
+     "function": "lifecycle light",
+     "headline": "01 / olhe o percurso · Acesso também tem entrada, mudança e saída. · 01 Entrada: que atividade exige a permissão? 02 Mudança: a responsabilidade continua a mesma? 03 Saída: quem retira?"
+    },
+    {
+     "function": "audit dark",
+     "headline": "02 / registro para revisão · O acesso precisa de uma justificativa atual. · Precisa? Atividade que exige a permissão. Quem acompanha? Responsável pela revisão. Quando revisar?"
+    },
+    {
+     "function": "permission light",
+     "headline": "03 / decisão de revisão · A permissão ainda serve ao trabalho? · Manter: a atividade continua exigindo. Ajustar: o papel mudou. Retirar: a atividade acabou."
+    },
+    {
+     "function": "check dark",
+     "headline": "Para levar ao trabalho · Quem revisa as permissões quando o papel muda? · 01 Identifique os acessos da função. 02 Valide a necessidade atual. 03 Registre e agende a próxima revisão."
+    }
+   ]
+  },
+  {
+   "id": "M09",
+   "name": "Briefing de conteúdo",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Partir da decisão que a pessoa precisa tomar para escolher o formato; briefing em perguntas e escolha de formato pelo conteúdo.",
+   "exemplo_nicho": "Organização de saúde pública",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Mais conteúdo. Para qual decisão? · O formato vem depois da pergunta que a pessoa precisa responder."
+    },
+    {
+     "function": "briefing dark",
+     "headline": "01 / antes do formato · Um briefing precisa orientar uma escolha. · 01 Para quem? 02 Qual decisão? 03 O que muda depois de ler?"
+    },
+    {
+     "function": "editorial light",
+     "headline": "02 / organize o percurso · A ideia precisa se desenvolver. · Começo: uma tensão reconhecível. Meio: relações e um exemplo. Fim: um próximo passo."
+    },
+    {
+     "function": "format dark",
+     "headline": "03 / escolha pelo conteúdo · Qual formato ajuda a decidir? · Comparação: quando duas alternativas precisam do mesmo critério. Sequência: quando há ordem a seguir. Consulta: quando a pessoa volta a procurar."
+    },
+    {
+     "function": "fill light",
+     "headline": "Para levar ao trabalho · O que muda para a pessoa depois deste conteúdo? · Situação: em que momento ajuda? Ideia central: que relação precisa ficar clara? Próximo passo: qual?"
+    }
+   ]
+  },
+  {
+   "id": "M10",
+   "name": "Rota de aprendizado",
+   "familia": "modelo de 5 páginas, layouts claro/escuro alternados",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Escolher o aprendizado pelo trabalho que se quer fazer; ampliar relações, partir de uma aplicação, registrar o percurso.",
+   "exemplo_nicho": "Técnico de manutenção industrial",
+   "structure": [
+    {
+     "function": "cover",
+     "headline": "Escolha o que estudar pelo trabalho que você quer fazer. · A máquina muda. O critério pode continuar com você."
+    },
+    {
+     "function": "territory light",
+     "headline": "01 / amplie as relações · Uma tarefa pode exigir mais de uma disciplina. · Mecânica · Elétrica · Dados de sensor · Segurança · Planejamento. Aprender como se conectam."
+    },
+    {
+     "function": "study dark",
+     "headline": "02 / parta da aplicação · Traga uma tarefa para o aprendizado. · 01 Observe o trabalho: que passagem ainda é obscura? 02 Escolha uma pergunta. 03 Teste uma mudança pequena."
+    },
+    {
+     "function": "route light",
+     "headline": "03 / aprenda com o percurso · Entender também pede voltar ao trabalho. · Observar uma situação ↓ Entender as relações ↓ Testar uma aplicação ↓ Registrar o que mudou"
+    },
+    {
+     "function": "invitation dark",
+     "headline": "Para levar ao trabalho · Quem já executa pode escolher o caminho. · [Convite da sua marca: o que você oferece, para quem, e o próximo passo concreto.]"
+    }
+   ]
+  },
+  {
+   "id": "D01",
+   "name": "Manifesto de conexão · variação com panoramas",
+   "familia": "variação de M01 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M01",
+   "licao": "O resultado atravessa mais de uma área; o trabalho continua depois da ferramenta e termina numa crença. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Clínica odontológica",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    },
+    {
+     "function": "panorama",
+     "papel": "aplicação"
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "name": "Raio-X da operação · variação com panoramas",
+   "familia": "variação de M02 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M02",
+   "licao": "Localizar onde o trabalho espera antes de acelerar; mostrar uma exceção com caminho de retorno. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Loja virtual de móveis",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "name": "Caso de cadastro e conversa · variação com panoramas",
+   "familia": "variação de M03 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M03",
+   "licao": "Um registro útil preserva a conversa; comparar o mesmo pedido com e sem contexto e fechar com um acordo de passagem. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Consultoria financeira B2B",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D04",
+   "name": "Do dado à decisão · variação com panoramas",
+   "familia": "variação de M04 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M04",
+   "licao": "Definir evento, base e período antes de comparar números; mostrar uma leitura incompleta e outra verificável. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Delivery de comida",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D05",
+   "name": "Mapa de integração · variação com panoramas",
+   "familia": "variação de M05 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M05",
+   "licao": "Conectar sistemas é combinar o que passa junto: contrato de informação, caminho de exceção e acordo final. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Agência de viagens",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    },
+    {
+     "function": "panorama",
+     "papel": "aplicação"
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "name": "Laboratório de experimento · variação com panoramas",
+   "familia": "variação de M06 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M06",
+   "licao": "Formular hipótese, comparar duas versões com uma pergunta definida e registrar o aprendizado para a decisão. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Aplicativo de idiomas",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "name": "Mito e critério · variação com panoramas",
+   "familia": "variação de M07 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M07",
+   "licao": "Questionar uma crença sem ridicularizar quem a adota; oferecer um critério de revisão em frentes e um exemplo de pedido melhor. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Escritório de contabilidade",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D08",
+   "name": "Checklist de acesso · variação com panoramas",
+   "familia": "variação de M08 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M08",
+   "licao": "Tratar permissão como ciclo (entrada, mudança, saída); registro com justificativa atual; decisão de manter ou ajustar. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Imobiliária",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D09",
+   "name": "Briefing de conteúdo · variação com panoramas",
+   "familia": "variação de M09 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M09",
+   "licao": "Partir da decisão que a pessoa precisa tomar para escolher o formato; briefing em perguntas e escolha de formato pelo conteúdo. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Organização de saúde pública",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "name": "Rota de aprendizado · variação com panoramas",
+   "familia": "variação de M10 em 8 páginas sobre fundo escuro, com três páginas panorama conectadas",
+   "status": "disponivel_para_avaliacao",
+   "variacao_de": "M10",
+   "licao": "Escolher o aprendizado pelo trabalho que se quer fazer; ampliar relações, partir de uma aplicação, registrar o percurso. A variação alonga a sequência com uma página de síntese em retrato e as três panorâmicas (situação, continuidade, aplicação).",
+   "exemplo_nicho": "Técnico de manutenção industrial",
+   "structure": [
+    {
+     "function": "cover"
+    },
+    {
+     "function": "solid"
+    },
+    {
+     "function": "panorama",
+     "papel": "situação"
+    },
+    {
+     "function": "panorama",
+     "papel": "continuidade"
+    },
+    {
+     "function": "portrait",
+     "papel": "pergunta para aplicar"
+    },
+    {
+     "function": "solid",
+     "papel": "exemplo ou decisão"
+    },
+    {
+     "function": "solid",
+     "papel": "para levar ao trabalho"
+    },
+    {
+     "function": "panorama",
+     "papel": "aplicação"
+    }
+   ]
+  },
+  {
+   "id": "P01",
+   "name": "Editorial de decisão",
+   "familia": "modelo editorial de 5 páginas",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Delegar com limite: definições comuns, tipos de decisão (decidir, consultar, escalar), caso do dia e roteiro final.",
+   "exemplo_nicho": "Cozinha de restaurante",
+   "structure": [
+    {
+     "function": "editorial cover photo-cover",
+     "headline": "O desenho da autonomia · Se tudo depende de você, o time espera. · Uma tarefa delegada ainda pode esconder uma decisão sem dono."
+    },
+    {
+     "function": "editorial",
+     "headline": "01 / antes do perfil · Autonomia começa no combinado. · Três definições ajudam a equipe a agir sem adivinhar: entrega, limite, retorno."
+    },
+    {
+     "function": "editorial photo-layout",
+     "headline": "02 / quem decide · A mesma equipe. Três tipos de decisão. · Decidir: dentro do limite acordado, agir e registrar. Consultar: fora do limite, perguntar antes. Escalar: risco alto, devolver."
+    },
+    {
+     "function": "editorial",
+     "headline": "03 / exemplo · Faltou um ingrediente no meio do serviço. · Cabe na margem: o chefe de turno troca e registra. Muda o prato: consulta. Afeta alergia: escala."
+    },
+    {
+     "function": "editorial",
+     "headline": "Para levar à próxima conversa · Delegue a decisão. Combine o limite. · 01 Você pode decidir… 02 Consulte quando… 03 Pare quando…"
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "name": "Arquitetura visual do conjunto de sistemas",
+   "familia": "modelo editorial de 5 páginas",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Desenhar o trabalho antes de escolher o sistema; contrato de passagem entre sistemas e caminho de exceção.",
+   "exemplo_nicho": "Rede de academias",
+   "structure": [
+    {
+     "function": "blueprint photo-cover",
+     "headline": "Planta de uma operação · Suas ferramentas existem. Tem desenho? · O nome do sistema importa menos que o trabalho que passa por ele."
+    },
+    {
+     "function": "blueprint",
+     "headline": "01 / função antes do nome · Desenhe o trabalho antes da ferramenta. · 01 Capturar: matrícula online. 02 Registrar: contrato e plano. 03 Acionar: catraca e boas-vindas."
+    },
+    {
+     "function": "blueprint photo-layout",
+     "headline": "02 / contrato de passagem · Conectar sistemas não transfere clareza. · Origem: de onde veio a matrícula e o que a pessoa escolheu. Destino: quem libera o acesso e quando."
+    },
+    {
+     "function": "blueprint",
+     "headline": "03 / quando falta informação · A exceção também precisa de caminho. · Ponto de verificação: a matrícula permite liberar o acesso? Sim: seguir. Não: devolver à recepção."
+    },
+    {
+     "function": "blueprint",
+     "headline": "Decisão de arquitetura · Antes de adicionar, escolha o papel. · Manter: a função está clara. Conectar: falta transportar informação. Substituir: o papel não é cumprido."
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "name": "Jornada em cenas",
+   "familia": "modelo editorial de 5 páginas",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Seguir uma conversa por três momentos: entrada, transferência, retorno; o cliente muda de área e a conversa precisa ficar.",
+   "exemplo_nicho": "Concessionária de veículos",
+   "structure": [
+    {
+     "function": "journey photo-cover",
+     "headline": "Uma conversa em três momentos · O cliente mudou de área. A conversa ficou. · A passagem pode estar concluída e a experiência ainda ter que recomeçar."
+    },
+    {
+     "function": "journey",
+     "headline": "01 / a entrada · O formulário termina. A conversa começa. · O que chegou: “Quero conhecer o modelo híbrido.” O registro identifica a pessoa, mas não esclarece o interesse."
+    },
+    {
+     "function": "journey photo-layout",
+     "headline": "02 / a transferência · O próximo vendedor precisa continuar. · Mesmo pedido: quer comparar híbrido e elétrico; já fez test-drive virtual."
+    },
+    {
+     "function": "journey",
+     "headline": "03 / o retorno · Se faltou contexto, o caso não pode sumir. · Identificar a lacuna. Nomear quem complementa. Retomar de onde parou."
+    },
+    {
+     "function": "journey",
+     "headline": "Acordo para a próxima passagem · O cliente continua. O contexto também? · 01 O que a pessoa precisa. 02 O que já foi dito. 03 Quem retoma."
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "name": "Diagnóstico comparado",
+   "familia": "modelo editorial de 5 páginas",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Investigar antes de corrigir: o mesmo registro, completo para quem?; comparar utilidade, corrigir a origem.",
+   "exemplo_nicho": "Hotel",
+   "structure": [
+    {
+     "function": "compare photo-cover",
+     "headline": "Investigar antes de corrigir · A reserva está completa. Para quem? · Um campo preenchido pode esconder uma decisão que ainda não pode ser tomada."
+    },
+    {
+     "function": "compare",
+     "headline": "01 / observe um caso · A pista está no que falta para agir. · Nome: identificado. Contato: disponível. Preferência: “quarto silencioso”. Próxima ação: não definida."
+    },
+    {
+     "function": "compare photo-layout",
+     "headline": "02 / preserve a mesma base · O que mudou foi a utilidade. · Antes (genérico): “Confirmar reserva.” Depois (com contexto): “Confirmar quarto silencioso e check-in tardio.”"
+    },
+    {
+     "function": "compare",
+     "headline": "03 / corrija a origem · Mais campos nem sempre ajudam. · 01 Localize a perda. 02 Mude a pergunta na origem. 03 Verifique no caso seguinte."
+    },
+    {
+     "function": "compare",
+     "headline": "Uma pergunta para acompanhar · Dá para continuar com o que chegou? · A) Escolha uma passagem. B) Ouça quem recebe. C) Ajuste o que passa."
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "name": "Ficha de autonomia",
+   "familia": "modelo editorial de 5 páginas",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Acordo curto para delegar: resultado, entrada, limite e exceção; exemplo preenchido e ficha em branco.",
+   "exemplo_nicho": "Equipe de suporte de loja virtual",
+   "structure": [
+    {
+     "function": "fieldbook photo-cover",
+     "headline": "Um acordo para usar · Delegar sem limite é deixar a próxima dúvida pronta. · Uma ficha curta torna objetivo, exceção e retorno mais claros."
+    },
+    {
+     "function": "fieldbook",
+     "headline": "01 / a entrega · Nomeie o resultado. Abra espaço para agir. · A) Objetivo: que problema resolve? B) Entrada: que contexto chega? C) Saída: o que é entregue?"
+    },
+    {
+     "function": "fieldbook photo-layout",
+     "headline": "02 / o limite · A exceção precisa de uma instrução. · Pausar quando faltar contexto que altere a decisão. Consultar quando o caso passar do valor combinado."
+    },
+    {
+     "function": "fieldbook",
+     "headline": "03 / exemplo · Uma rotina de triagem. Um limite explícito. · Pode: organizar chamados pelas categorias definidas. Consulta: reembolso acima do teto. Escala: ameaça jurídica."
+    },
+    {
+     "function": "fieldbook",
+     "headline": "Ficha para a próxima tarefa · Antes de delegar, complete o acordo. · ☐ Resultado claro. ☐ Limite combinado. ☐ Exceções e retorno definidos."
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "name": "Dossiê de evidências",
+   "familia": "modelo editorial de 5 páginas",
+   "status": "disponivel_para_avaliacao",
+   "licao": "Separar o que a fonte afirma do que é interpretação; sempre com fonte, data e base; teste pequeno antes de escalar.",
+   "exemplo_nicho": "Indústria alimentícia (exemplo ilustrativo)",
+   "structure": [
+    {
+     "function": "dossier photo-cover",
+     "headline": "Leitura de um anúncio setorial · A norma mudou. E a rotina da fábrica? · A regra abre uma possibilidade. O processo ainda precisa de um acordo. Fonte: [instituição], [data]."
+    },
+    {
+     "function": "dossier",
+     "headline": "01 / a evidência · Comece pelo que a fonte afirma. · [Instituição] / [data] · “[Trecho curto e literal da fonte.]” Base: [o que o documento cobre e não cobre]."
+    },
+    {
+     "function": "dossier photo-layout",
+     "headline": "02 / o mecanismo · Uma etapa muda. O registro também. · Antes: conferência manual por lote. Depois: registro por etapa. Capacidade: o que a fábrica precisa para cumprir."
+    },
+    {
+     "function": "dossier",
+     "headline": "03 / fato e interpretação · A regra existe. O acordo interno é seu. · Descrito na fonte: [o que o documento diz]. Interpretação nossa: [o que concluímos e o limite dessa conclusão]."
+    },
+    {
+     "function": "dossier",
+     "headline": "Da leitura ao próximo teste · Antes de escalar, acompanhe um lote. · 01 O pedido chegou completo? 02 O registro cobre a etapa? 03 Quem confere?"
+    }
+   ]
+  }
+ ]
+}

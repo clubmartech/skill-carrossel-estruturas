@@ -1,0 +1,6 @@
+interface:
+  display_name: "Carrosséis · estruturas e formatos"
+  short_description: "Escolhe modelos e organiza capa, internas e fecho."
+  default_prompt: "Use $carrossel-estruturas para planejar um carrossel sobre meu tema usando os estruturas de referência."
+policy:
+  allow_implicit_invocation: true

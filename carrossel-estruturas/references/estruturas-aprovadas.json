@@ -1,0 +1,247 @@
+[
+  {
+    "id": "E01",
+    "name": "Cinema do atrito",
+    "context": "Operação, gargalos e dependências",
+    "structure": [
+      "capa",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "aplicacao",
+      "exemplo_visual",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      2,
+      3
+    ],
+    "slides_example": 7,
+    "exemplo": {
+      "nicho": "Restaurante com cozinha em horário de pico",
+      "tema": "Por que o prato demora se a cozinha está cheia?",
+      "licao": "Gargalo escondido: a comanda espera o molho, não o cozinheiro."
+    }
+  },
+  {
+    "id": "E02",
+    "name": "Arquivo vivo",
+    "context": "Cadastro, contexto e documentação",
+    "structure": [
+      "capa",
+      "sintese",
+      "contexto",
+      "mecanismo",
+      "aplicacao",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      3,
+      4
+    ],
+    "slides_example": 6,
+    "exemplo": {
+      "nicho": "Clínica de fisioterapia",
+      "tema": "O prontuário existe. Quem lê antes da sessão?",
+      "licao": "O registro só vale se a próxima pessoa continua de onde a anterior parou."
+    }
+  },
+  {
+    "id": "E03",
+    "name": "Óptica da decisão",
+    "context": "Métricas, diagnóstico e interpretação",
+    "structure": [
+      "capa",
+      "aplicacao",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "exemplo_visual",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      3,
+      4
+    ],
+    "slides_example": 7,
+    "exemplo": {
+      "nicho": "Loja de roupas online",
+      "tema": "Vendas subiram. Foi a campanha ou o feriado?",
+      "licao": "O indicador responde a uma pergunta; sem ela, o gráfico só enfeita."
+    }
+  },
+  {
+    "id": "E04",
+    "name": "Oficina do trabalho",
+    "context": "IA, execução e retrabalho",
+    "structure": [
+      "capa",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "aplicacao",
+      "exemplo_visual",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      2,
+      3
+    ],
+    "slides_example": 7,
+    "exemplo": {
+      "nicho": "Escritório de contabilidade",
+      "tema": "A IA resumiu o balanço. Quem refaz as contas?",
+      "licao": "Executar mais rápido não elimina a conferência; muda onde ela fica."
+    }
+  },
+  {
+    "id": "E05",
+    "name": "Espaço de escolha",
+    "context": "Liderança, foco e prioridade",
+    "structure": [
+      "capa",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "aplicacao",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      2,
+      3
+    ],
+    "slides_example": 6,
+    "exemplo": {
+      "nicho": "Coordenação de uma escola",
+      "tema": "Tudo é prioridade? Então nada é.",
+      "licao": "Liderar é escolher o que fica de fora e dizer isso em voz alta."
+    }
+  },
+  {
+    "id": "E06",
+    "name": "Central de acordos",
+    "context": "Reuniões, comunicação e alinhamento",
+    "structure": [
+      "capa",
+      "sintese",
+      "contexto",
+      "mecanismo",
+      "aplicacao",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      3,
+      4
+    ],
+    "slides_example": 6,
+    "exemplo": {
+      "nicho": "Associação de moradores",
+      "tema": "A reunião acabou. O que ficou combinado?",
+      "licao": "Alinhar é registrar quem faz o quê até quando, não só concordar na sala."
+    }
+  },
+  {
+    "id": "E07",
+    "name": "Campo de autonomia",
+    "context": "Delegação e decisão",
+    "structure": [
+      "capa",
+      "aplicacao",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "exemplo_visual",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      3,
+      4
+    ],
+    "slides_example": 7,
+    "exemplo": {
+      "nicho": "Agência de viagens pequena",
+      "tema": "Se toda dúvida passa por você, a agência para.",
+      "licao": "Delegar é combinar o limite da decisão, não largar a tarefa."
+    }
+  },
+  {
+    "id": "E08",
+    "name": "Estrutura para crescer",
+    "context": "Escala, ferramentas e capacidade",
+    "structure": [
+      "capa",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "aplicacao",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      2,
+      3
+    ],
+    "slides_example": 6,
+    "exemplo": {
+      "nicho": "Rede de academias",
+      "tema": "Crescer de 2 para 6 unidades com a mesma planilha?",
+      "licao": "Escala pede estrutura antes de pedir ferramenta nova."
+    }
+  },
+  {
+    "id": "E09",
+    "name": "Ponto de vista",
+    "context": "Conteúdo, repertório e recorte",
+    "structure": [
+      "capa",
+      "contexto",
+      "mecanismo",
+      "sintese",
+      "aplicacao",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      2,
+      3
+    ],
+    "slides_example": 6,
+    "exemplo": {
+      "nicho": "Nutricionista autônoma",
+      "tema": "Todo mundo posta receita. Qual é o seu recorte?",
+      "licao": "Ponto de vista é o que sobra depois de escolher o que não dizer."
+    }
+  },
+  {
+    "id": "E10",
+    "name": "Biblioteca de continuidade",
+    "context": "Conhecimento, processos e aprendizagem",
+    "structure": [
+      "capa",
+      "sintese",
+      "contexto",
+      "mecanismo",
+      "aplicacao",
+      "exemplo_visual",
+      "encerramento"
+    ],
+    "status": "referencia",
+    "continuity": [
+      3,
+      4
+    ],
+    "slides_example": 7,
+    "exemplo": {
+      "nicho": "Equipe de manutenção industrial",
+      "tema": "O técnico saiu e levou o procedimento na cabeça.",
+      "licao": "Conhecimento que não vira rotina documentada vai embora com a pessoa."
+    }
+  }
+]
